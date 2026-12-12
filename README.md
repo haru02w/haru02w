@@ -1,7 +1,24 @@
 # haru02w (João Victor Millane)
 
-I'm a Brazillian developer willing to work with critical software like IOT,
-Firmwares or any complex software.
+```console
+haru02w@github:~$ whoami
+João Victor Millane — Software Engineer, Platform & Security
+São Paulo, Brazil
+
+haru02w@github:~$ cat now.txt
+Security Engineering @ QI Tech
+- Secret rotation: ~2,000 secrets/day across 400+ APIs, zero downtime
+- Approval-gated remote execution on ~450 endpoints
+- CVE and secret scanning gates in CI for 120+ developers
+
+haru02w@github:~$ ls ~/projects
+homelab/  nixos-config/  yaoss/  x86-bootloader/  libdsa/
+
+haru02w@github:~$ wc -l ~/nixos-config/**/*.nix | tail -1
+8000 total
+
+haru02w@github:~$ █
+```
 
 ### Languages
 [![Languages](https://skillicons.dev/icons?i=c,cpp,nix,python,lua,java,php,bash,md)](https://skillicons.dev)
