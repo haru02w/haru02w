@@ -21,7 +21,9 @@ haru02w@github:~$ █
 ```
 
 ### Languages
-[![Languages](https://skillicons.dev/icons?i=c,cpp,nix,python,lua,java,php,bash,md)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=c,cpp,nix,python,java,go,bash,md)](https://skillicons.dev)
+### Cloud & Backend
+[![Cloud & Backend](https://skillicons.dev/icons?i=gcp,aws,kubernetes,terraform,django,postgres,mysql,gitlab,grafana)](https://skillicons.dev)
 ### Extras
 [![Extras](https://skillicons.dev/icons?i=git,linux,bash,neovim,docker,raspberrypi,regex)](https://skillicons.dev)
 
